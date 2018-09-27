@@ -22,9 +22,9 @@ Do not forget to run `composer install` and add `require 'vendor/autoload.php';`
 
 ### Manually Installation
 
-Alternatively, you could download [`PHPMailerHandler.php`][link-handler] from GitHub and then manually include it in your script. You also have to install Monolog and PHPMailer manually.
+Alternatively, you could download all files in directory [`src`][link-handlers] from GitHub and then manually include them in your script. You also have to install Monolog and PHPMailer manually.
 
 [link-monolog]: https://github.com/Seldaek/monolog/
 [link-phpmailer]: https://github.com/PHPMailer/PHPMailer/
 [link-composer]: https://getcomposer.org/
-[link-handler]: https://github.com/filips123/MonologPHPMailer/blob/master/src/PHPMailerHandler.php
+[link-handlers]: https://github.com/filips123/MonologPHPMailer/tree/master/src/
