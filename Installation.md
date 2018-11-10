@@ -24,6 +24,7 @@ Do not forget to run `composer install` and add `require 'vendor/autoload.php';`
 
 Alternatively, you could download all files in directory [`src`][link-handlers] from GitHub and then manually include them in your script. You also have to install Monolog and PHPMailer manually.
 
+[link-php]: https://php.net/
 [link-monolog]: https://github.com/Seldaek/monolog/
 [link-phpmailer]: https://github.com/PHPMailer/PHPMailer/
 [link-composer]: https://getcomposer.org/
